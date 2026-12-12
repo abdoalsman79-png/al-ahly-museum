@@ -12,5 +12,6 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
-  </body>
+  <script>/* visit-tracker */!function(){try{var U="https://visit-tracker-nine.vercel.app/api/visit",d={p:location.pathname,r:document.referrer||"",t:(document.title||"").slice(0,120),w:(screen&&screen.width)||0};function g(){var q=U+"?site="+encodeURIComponent(location.hostname),b=JSON.stringify(d);if(navigator.sendBeacon){try{navigator.sendBeacon(q,new Blob([b],{type:"text/plain"}));return}catch(e){}}var i=new Image();i.src=q+"&p="+encodeURIComponent(d.p)+"&r="+encodeURIComponent(d.r)+"&t="+encodeURIComponent(d.t)+"&w="+d.w}if(navigator.userAgentData&&navigator.userAgentData.getHighEntropyValues){navigator.userAgentData.getHighEntropyValues(["model","platform","platformVersion"]).then(function(v){d.m=v.model||"";d.pl=(v.platform||"")+(v.platformVersion?" "+v.platformVersion:"");g()}).catch(g)}else g()}catch(e){}}();</script>
+</body>
 </html>
